@@ -1,0 +1,1 @@
+export const IMGBB_API_KEY = "your_real_imgbb_api_key";
